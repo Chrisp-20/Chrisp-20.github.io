@@ -1,11 +1,7 @@
-# Portafolio
+# Mi portafolio
 
-Mi sitio personal con proyectos de Web, BI & Data, Analítica e IoT.
+Mi sitio personal, hecho con HTML, CSS y JavaScript.
 
 **[Ver sitio](https://chrisp-20.github.io)**
 
-## Tecnologías
-HTML, CSS y JavaScript, sin frameworks. Publicado con GitHub Pages.
-
-## Ejecutar localmente
-Clona el repositorio y abre `index.html` en el navegador.
+El código es de referencia. El contenido y los datos personales son míos: si usas el diseño como base, reemplázalos por los tuyos.
